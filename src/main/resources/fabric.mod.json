@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "oreoverlay",
+	"version": "${version}",
+	"name": "OreOverlay",
+	"description": "Client-side ore overlay that renders imported ore markers from cached JSON.",
+	"license": "CC0-1.0",
+	"icon": "assets/oreoverlay/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"io.armi.oreoverlay.OreOverlayClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
